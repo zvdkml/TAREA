@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <style>
+        body {
+            font-family: "Poppins", Arial, sans-serif;
+            background: linear-gradient(135deg, #74ABE2, #5563DE);
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: white;
+            padding: 40px 50px;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+            text-align: center;
+            width: 380px;
+            transition: transform 0.3s ease;
+        }
+
+        .container:hover {
+            transform: scale(1.02);
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 1.9em;
+            margin-bottom: 10px;
+        }
+
+        hr {
+            border: none;
+            height: 3px;
+            background: linear-gradient(to right, #74ABE2, #5563DE);
+            border-radius: 2px;
+            margin-bottom: 25px;
+        }
+        select {
+            width: 100%;
+            padding: 12px;
+            font-size: 1em;
+            border-radius: 8px;
+            border: 2px solid #5563DE;
+            background-color: #f9f9f9;
+            transition: 0.3s;
+            outline: none;
+        }
+
+        select:focus {
+            border-color: #74ABE2;
+            box-shadow: 0 0 8px rgba(85,99,222,0.4);
+        }
+        button {
+            margin-top: 25px;
+            padding: 12px;
+            width: 100%;
+            font-size: 1.1em;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: linear-gradient(to right, #5563DE, #74ABE2);
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 12px rgba(85,99,222,0.4);
+        }
+        #res {
+            margin-top: 30px;
+            background-color: #f4f6ff;
+            border: 2px solid #5563DE;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: left;
+            color: #333;
+            font-size: 1em;
+            box-shadow: inset 0 0 8px rgba(85,99,222,0.1);
+            transition: 0.3s;
+        }
+
+        #res:hover {
+            background-color: #eef1ff;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #999;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Ejercicio 1</h1>
+
+        <select id="cbxdia">
+            <option value="0">Seleccione</option>
+            <option value="1">Lunes</option>
+            <option value="2">Martes</option>
+            <option value="3">Miércoles</option>
+            <option value="4">Jueves</option>
+            <option value="5">Viernes</option>
+        </select>
+        <button id="btnprocesar">Generar Horario</button>
+        <div style="background-color: rgb(255, 255, 255);" id="res">
+            Respuesta
+        </div>
+    </div>
+</body>
+</html>
+<script>
+    $('#btnprocesar').click(function(){
+        //PETICIÓN ASÍNCRONA
+        dia= $('#cbxdia').val();
+        console.log(dia);
+        param={'dia':dia}
+
+        $.ajax({
+            url:'ejercicio2.php',
+            type:'get',
+            data: param,
+            success: function(res){
+                //console.log(res)
+                //document.getElementById('res').innerHTML=res;
+                $('#res').html(res); 
+            }
+        })
+    });
+</script>
