@@ -1,15 +1,13 @@
 <?php
 #CULMINAR LA LÓGICA PARA OBTENER EL DÍA 
-$dia= $_GET['cbxdia']; 
-$dia_sel=""; 
-$hora_sel="";
-$prof1=""; 
-$curso1="";
-$entorno="";
-$ambien="";
+$dia= isset($_GET['cbxdia']) ? $_GET['cbxdia'] : 0;
+$dia_sel = "";
+$dia_sel1 = ""; $hora_sel1 = ""; $prof1 = ""; $curso1 = ""; $entorno1 = ""; $ambien1 = "";
+$dia_sel2 = ""; $hora_sel2 = ""; $prof2 = ""; $curso2 = ""; $entorno2 = ""; $ambien2 = "";
 
 switch($dia){
     case 1:
+        $dia_sel = "Lunes";
         $dia_sel1="P-A Lunes";
         $hora_sel1="1:30pm-3:45pm";
         $prof1="LUIGI VICTOR COLQUE CARCAUSTO";
@@ -24,6 +22,7 @@ switch($dia){
         $ambien2="Aula 204";
     break;
     case 2:
+        $dia_sel = "Martes";
         $dia_sel1="P-A Martes";
         $hora_sel1="1:30pm-3:45pm";
         $prof1="LUIGI VICTOR COLQUE CARCAUSTO";
@@ -38,6 +37,7 @@ switch($dia){
         $ambien2="Aula 204";
     break;
     case 3:
+        $dia_sel = "Miércoles";
         $dia_sel1="P-A Miércoles";
         $hora_sel1="10:15am-11:45am";
         $prof1="JULISSA KARINA GONZALES";
@@ -52,6 +52,7 @@ switch($dia){
         $ambien2="Teams";
     break;
     case 4:
+        $dia_sel = "Jueves";
         $dia_sel1="P-A Jueves";
         $hora_sel1="1:30pm-3:45pm";
         $prof1="JESUS ROMERO VILLANUEVA";
@@ -64,6 +65,21 @@ switch($dia){
         $curso2="BACKEND DEVELOPER WEB - TEC";
         $entorno2="Presencial";
         $ambien2="Aula 304";
+    break;
+    case 5:
+        $dia_sel = "Viernes";
+        $dia_sel1="P-A Viernes";
+        $hora_sel1="1:00pm-5:45pm";
+        $prof1="JESUS ROMERO VILLANUEVA";
+        $curso1="PYTHON";
+        $entorno1="Presencial";
+        $ambien1="Aula 309";
+        $dia_sel2="";
+        $hora_sel2="";
+        $prof2="";
+        $curso2="";
+        $entorno2="";
+        $ambien2="";
     break;
 }
 ?>
