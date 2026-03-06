@@ -17,9 +17,9 @@ switch($dia){
         $dia_sel2="P-A Lunes";
         $hora_sel2="4:00pm-5:30pm";
         $prof2="LUIGI VICTOR COLQUE CARCAUSTO";
-        $curso2="BACKEND DEVELOPER WEB - TEC";
+        $curso2="SEMINARIO DE PRACTICAS";
         $entorno2="Presencial";
-        $ambien2="Aula 204";
+        $ambien2="Aula 308";
     break;
     case 2:
         $dia_sel = "Martes";
@@ -32,9 +32,9 @@ switch($dia){
         $dia_sel2="P-A Martes";
         $hora_sel2="4:00pm-5:30pm";
         $prof2="LUIGI VICTOR COLQUE CARCAUSTO";
-        $curso2="BACKEND DEVELOPER WEB - TEC";
+        $curso2="SEMINARIO DE PRACTICAS";
         $entorno2="Presencial";
-        $ambien2="Aula 204";
+        $ambien2="Aula 308";
     break;
     case 3:
         $dia_sel = "Miércoles";
@@ -46,10 +46,10 @@ switch($dia){
         $ambien1="Teams";
         $dia_sel2="P-A Miércoles";
         $hora_sel2="4:00pm-6:00pm";
-        $prof2="JOSSELYN MAMANI BELLIDO";
-        $curso2="TÉCNICAS DE LA COMUNICACIÓN";
-        $entorno2="Virtual";
-        $ambien2="Teams";
+        $prof2="JULISSA KARINA GONZALES";
+        $curso2="SEMINARIO DE PRACTICAS";
+        $entorno2 = "Presencial";
+        $ambien2="Aula 308";
     break;
     case 4:
         $dia_sel = "Jueves";
@@ -62,9 +62,9 @@ switch($dia){
         $dia_sel2="P-A Jueves";
         $hora_sel2="4:00pm-5:30pm";
         $prof2="JESUS ROMERO VILLANUEVA";
-        $curso2="BACKEND DEVELOPER WEB - TEC";
+        $curso2="SEMINARIO DE PRACTICAS";
         $entorno2="Presencial";
-        $ambien2="Aula 304";
+        $ambien2="Aula 308";
     break;
     case 5:
         $dia_sel = "Viernes";
